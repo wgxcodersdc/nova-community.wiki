@@ -1,1 +1,6 @@
-test
+We've been holding NoVa-based Women Who Code DC meetups since September of 2016. We attempt to move the meetup location around a bit, since the NoVa area is large and commuting is time-consuming! This list contains places where we've been before. In some cases, host companies have specifically indicated that they'd enjoy hosting our meetups again in the future -- these are indicated with a *.
+
+* Digital Globe
+* Appian 
+* Loudoun County Public Library: Gum Spring Library
+* Loudoun County Public Library: Sterling Library
