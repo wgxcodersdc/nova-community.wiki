@@ -5,4 +5,6 @@ We've been holding NoVa-based Women Who Code DC meetups since September of 2016.
 * Loudoun County Public Library: Gum Spring Library (Aldie)
 * Loudoun County Public Library: Sterling Library (Sterling)
 * K12 (Herndon)
+* Sheraton Tyson's (as a free evening event affiliated with php[world])
+
 
